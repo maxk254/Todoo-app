@@ -1,0 +1,20 @@
+/* src/components/ListTask.css */
+.filter-buttons {
+  margin-bottom: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.filter-button {
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  background-color: #ecf0f1;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.filter-button:hover {
+  background-color: #dcdde1;
+}
